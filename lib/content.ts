@@ -84,10 +84,55 @@ export const testimonials = [
   { name: "Startup Client", company: "AI Dashboard", quote: "Clean UI, fast responses and a dashboard that felt production-ready from the first demo.", result: "Launch-ready MVP" }
 ];
 
+// export const packages = [
+//   { name: "Launch Website", price: "₹15k–₹25k", slug: "launch-website", desc: "For local businesses that need trust + WhatsApp enquiries fast.", features: ["1-5 pages", "Mobile responsive", "WhatsApp/call CTA", "SEO basics", "2-5 day delivery"] },
+//   { name: "Growth Web App", price: "₹35k–₹80k", slug: "growth-web-app", desc: "For startups or teams that need dashboards, auth and backend flows.", features: ["Next.js app", "Auth + database", "Dashboard UI", "API integration", "Deploy support"], },
+//   { name: "Performance Sprint", price: "₹20k–₹60k", slug: "performance-sprint", desc: "For existing websites that feel slow, old or low-converting.", features: ["Core Web Vitals audit", "Bundle/API optimization", "Migration plan", "SEO fixes", "Before/after report"] }
+// ];
+
 export const packages = [
-  { name: "Launch Website", price: "₹15k–₹25k", slug: "launch-website", desc: "For local businesses that need trust + WhatsApp enquiries fast.", features: ["1-5 pages", "Mobile responsive", "WhatsApp/call CTA", "SEO basics", "2-5 day delivery"] },
-  { name: "Growth Web App", price: "₹35k–₹80k", slug: "growth-web-app", desc: "For startups or teams that need dashboards, auth and backend flows.", features: ["Next.js app", "Auth + database", "Dashboard UI", "API integration", "Deploy support"], },
-  { name: "Performance Sprint", price: "₹20k–₹60k", slug: "performance-sprint", desc: "For existing websites that feel slow, old or low-converting.", features: ["Core Web Vitals audit", "Bundle/API optimization", "Migration plan", "SEO fixes", "Before/after report"] }
+  {
+    name: "Launch Website",
+    price: "₹15k–₹25k",
+    slug: "launch-website",
+    highlighted: false,
+    desc: "For local businesses that need trust + WhatsApp enquiries fast.",
+    features: [
+      "1-5 pages",
+      "Mobile responsive",
+      "WhatsApp/call CTA",
+      "SEO basics",
+      "2-5 day delivery"
+    ]
+  },
+  {
+    name: "Growth Web App",
+    price: "₹35k–₹80k",
+    slug: "growth-web-app",
+    highlighted: false,
+    desc: "For startups or teams that need dashboards, auth and backend flows.",
+    features: [
+      "Next.js app",
+      "Auth + database",
+      "Dashboard UI",
+      "API integration",
+      "Deploy support"
+    ]
+  },
+  {
+    name: "Performance Sprint",
+    price: "₹20k–₹60k",
+    slug: "performance-sprint",
+    highlighted: false,
+    desc: "For existing websites that feel slow, old or low-converting.",
+    features: [
+      "Core Web Vitals audit",
+      "Bundle/API optimization",
+      "Migration plan",
+      "SEO fixes",
+      "Before/after report"
+    ]
+  }
 ];
 
 export const process = [
