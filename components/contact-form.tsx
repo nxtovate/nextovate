@@ -29,7 +29,7 @@ export function ContactForm() {
       <button disabled={status === "loading"} className="inline-flex items-center justify-center rounded-full bg-ink px-6 py-3 text-sm font-medium text-canvas shadow-dream transition hover:-translate-y-1 disabled:opacity-60">
         {status === "loading" ? "Sending..." : "Send project details"} <Send className="ml-2 h-4 w-4" />
       </button>
-      {status === "success" && <p className="rounded-2xl bg-accent2/10 px-4 py-3 text-sm font-medium text-ink">Lead saved. Check `/admin` dashboard locally.</p>}
+      {status === "success" && <p className="rounded-2xl bg-accent2/10 px-4 py-3 text-sm font-medium text-ink">Lead saved.</p>}
       {status === "error" && <p className="rounded-2xl bg-red-500/10 px-4 py-3 text-sm font-medium text-red-600">Something went wrong. Please use WhatsApp.</p>}
       <ButtonLink href={whatsappForPackage()} variant="secondary" className="w-full">Or send message on WhatsApp</ButtonLink>
     </form>
